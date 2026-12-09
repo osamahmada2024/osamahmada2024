@@ -1,82 +1,90 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-dark.svg" alt="Osama Hamada, AI Solutions Developer" width="100%">
-</picture>
+<h1>
+  𝑶𝒔𝒂𝒎𝒂 𝑯𝒂𝒎𝒂𝒅𝒂
+  <!-- علامة التوثيق المشرشرة جنب الاسم مباشرة -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" height="22" valign="middle" alt="Verified Badge" />
+  <!-- التوقيع عايم على اليمين في نفس السطر بالملي بدون أي فراغات علوية -->
+  <img align="right" src="https://docs.google.com/uc?export=view&id=1iB5kzUrIdF3IfM4VNjdWgvGuo_KJwEnt" width="155" alt="Osama Hamada Signature Watermark" />
+</h1>
 
-<p align="center">
-  <b>Agentic AI</b> · <b>Computer Vision</b> · <b>Brain-Computer Interfaces</b> · <b>MLOps</b><br>
-  Cairo, Egypt
+<br clear="right">
+
+### 𝑨𝑰 𝑺𝒐𝒍𝒖𝒕𝒊𝒐𝒏𝒔 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒆𝒓 | 𝑴𝒂𝒄𝒉𝒊𝒏𝒆 𝑳𝒆𝒂𝒓𝒏𝒊𝒏𝒈 | 𝑫𝒆𝒆𝒑 𝑳𝒆𝒂𝒓𝒏𝒊𝒏𝒈 | 𝑪𝒍𝒐𝒖𝒅 𝑫𝒆𝒑𝒍𝒐𝒚𝒎𝒆𝒏𝒕
+
+<p align="left">
+  <!-- تم إزالة الخطوط المتموجة وبقيت الكلمات فقط -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=800&color=38BDF8&width=380&lines=Agentic+AI+%26+LangGraph+Architect;Advanced+Computer+Vision+%26+GANs;MLOps+%26+Intelligent+Microservices" alt="Typing SVG" />
 </p>
 
+---
+
+### Summary
+
+𝑨𝑰 𝑺𝒐𝒍𝒖𝒕𝒊𝒐𝒏𝒔 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒆𝒓 specializing in 𝑫𝒆𝒆𝒑 𝑳𝒆𝒂𝒓𝒏𝒊𝒏𝒈, 𝑨𝒈𝒆𝒏𝒕𝒊𝒄 𝑨𝑰, and 𝑪𝒐𝒎𝒑𝒖𝒕𝒆𝒓 𝑽𝒊𝒔𝒊𝒐𝒏 with hands-on experience building end-to-end intelligent systems. Proven track record in competitive environments, achieving 𝑻𝒐𝒑 10% in an international 𝑩𝑪𝑰 competition, developing multi-agent 𝑳𝒂𝒏𝒈𝑮𝒓𝒂𝒑𝒉 systems, 𝑮𝑨𝑵-based face processing pipelines, and production 𝑹𝑨𝑮 architectures.
+
+Proficient in 𝑭𝒂𝒔𝒕𝑨𝑷𝑰, 𝑫𝒐𝒄𝒌𝒆𝒓, 𝑴𝒐𝒏𝒈𝒐𝑫𝑩, 𝑪𝑰/𝑪𝑫, and cloud deployment on 𝑹𝒂𝒊𝒍𝒘𝒂𝒚 and 𝑷𝒚𝒕𝒉𝒐𝒏𝑨𝒏𝒚𝒘𝒉𝒆𝒓𝒆. Passionate about translating cutting-edge research into scalable, production-ready 𝑨𝑰 solutions.
+
+---
+
+### Technical Deep Dive (Tech Stack)
+
+#### Artificial Intelligence & Data Science
 <p align="center">
-  <a href="https://linkedin.com/in/usama-hamada"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:hmsosama773@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://kaggle.com/osamahamadaml"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"></a>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi,flask" alt="AI Stack" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img src="./assets/stats-dark.svg" alt="Top 10% in an international BCI competition, rank 23 of 215, 94.32% accuracy on BETH, 8 LangGraph agents" width="100%">
-</picture>
+#### Core Languages, DevOps & Infrastructure
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,bash,powershell,docker,aws,mongodb,mysql" alt="Infra Stack" />
+</p>
 
-## About
+#### Environments & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,pycharm,postman" alt="Tools Stack" />
+</p>
 
-I build end-to-end intelligent systems: multi-agent **LangGraph** pipelines, **GAN**-based face processing, production **RAG** services, and EEG classification models for brain-computer interfaces. I like taking research ideas all the way to something deployed and usable.
+---
 
-## Featured work
+### Featured Production Pipelines
 
-<table>
+<table width="100%" border="0">
   <tr>
     <td width="50%" valign="top">
-      <h3>Cyroxen</h3>
-      <sub>Graduation project · SOC AI</sub>
-      <p>AI-driven security operations platform. A Python collector streams Linux kernel telemetry into a LangGraph triage agent and an ONNX anomaly model, raising MITRE ATT&amp;CK alerts in a live console. <b>94.32% accuracy on BETH.</b></p>
-      <a href="https://cyroxen.app">Live app</a>
+      <h4> 𝑵𝒆𝒖𝒓𝒊𝒏𝒂 — 𝑨𝒈𝒆𝒏𝒕𝒊𝒄 𝑨𝑰 𝑭𝒂𝒄𝒆 𝑺𝒕𝒚𝒍𝒆 𝑻𝒓𝒂𝒏𝒔𝒇𝒆𝒓</h4>
+      <p>Multi-agent architecture orchestrating an autonomous conversation-to-image pipeline using <b>StarGAN v2</b>, <b>LangGraph</b>, CodeFormer, and Real-ESRGAN. Deployed via 3 Docker microservices.</p>
+      <a href="https://github.com/osamahmada2024/Neurina">GitHub Repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Neurina</h3>
-      <sub>Agentic AI · Computer vision</sub>
-      <p>Face style transfer where eight LangGraph agents run a conversation-to-image pipeline on StarGAN v2, with CodeFormer and Real-ESRGAN restoration, ChromaDB RAG and FastAPI microservices.</p>
-      <a href="https://neurina-xai-web-app.vercel.app/en">Live app</a> · <a href="https://github.com/osamahmada2024/Neurina">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>MTC-AIC3 · BCI competition</h3>
-      <sub>Motor imagery + SSVEP</sub>
-      <p>Led the team building hierarchical neural networks for two EEG tasks. Pipeline: raw signal, common average reference, bandpass filtering. <b>Rank 23 of 215 teams, 0.67039 accuracy.</b></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>mini_rag</h3>
-      <sub>Ingestion pipeline</sub>
-      <p>FastAPI document service on LangChain with smart recursive chunking and async MongoDB persistence, containerised with a clean MVC layout.</p>
-      <a href="https://github.com/osamahmada2024/mini_rag">Code</a>
+      <h4> 𝒎𝒊𝒏𝒊_𝒓𝒂𝒈 — 𝑰𝒏𝒕𝒆𝒍𝒍𝒊𝒈𝒆𝒏𝒕 𝑰𝒏𝒈𝒆𝒔𝒕𝒊𝒐𝒏 𝑷𝒊𝒑𝒆𝒍𝒊𝒏𝒆</h4>
+      <p>FastAPI document processing service powered by <b>LangChain</b> featuring smart recursive text chunking and async MongoDB persistence. Fully containerized with clean MVC.</p>
+      <a href="https://github.com/osamahmada2024/mini_rag">GitHub Repository</a>
     </td>
   </tr>
 </table>
 
-## Stack
+---
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi,flask,python,cpp,java&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi,flask,python,cpp,java&theme=light">
-    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi,flask,python,cpp,java&theme=dark" alt="AI and languages">
-  </picture>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,aws,mongodb,mysql,bash,powershell,git,github,vscode,postman&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,aws,mongodb,mysql,bash,powershell,git,github,vscode,postman&theme=light">
-    <img src="https://skillicons.dev/icons?i=docker,aws,mongodb,mysql,bash,powershell,git,github,vscode,postman&theme=dark" alt="Infrastructure and tools">
-  </picture>
+### GitHub Core Analytics
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=osamahmada2024&theme=tokyonight" width="100%" alt="GitHub Streak" />
+  
+  <br><br>
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=osamahmada2024&theme=react-dark&bg_color=1a1b26&title_color=38bdf8&line=38bdf8&point=ffffff" width="100%" alt="GitHub Activity Graph" />
+</div>
+
+---
+
+### Connect & Collaborate
+
+<p align="center">
+  <a href="https://linkedin.com/in/osama-hamada-09689b2b3" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>&nbsp;&nbsp;
+  <a href="mailto:hmsosama773@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>&nbsp;&nbsp;
+  <a href="https://kaggle.com/osamahamadaml" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-%2320BEFF.svg?style=for-the-badge&logo=Kaggle&logoColor=white" alt="Kaggle"/>
+  </a>
 </p>
-
-## GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=osamahmada2024&theme=tokyonight&hide_border=true&background=0F1526">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=osamahmada2024&theme=default&hide_border=true">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=osamahmada2024&theme=tokyonight&hide_border=true&background=0F1526" alt="GitHub streak" width="100%">
-</picture>
